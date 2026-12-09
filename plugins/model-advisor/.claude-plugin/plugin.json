@@ -1,0 +1,1 @@
+{ "name": "model-advisor", "version": "0.1.0", "description": "Schlägt beim Tippen einer Aufgabe Modell und Effort-Stufe vor", "types": "./types/index.d.ts" }

@@ -1,0 +1,1 @@
+{ "name": "output-trimmer", "version": "0.1.0", "description": "Kürzt sehr lange Befehlsausgaben, bevor sie den Kontext füllen, und speichert die volle Ausgabe in eine Datei", "types": "./types/index.d.ts" }

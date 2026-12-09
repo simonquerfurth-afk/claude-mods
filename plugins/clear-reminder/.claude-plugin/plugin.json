@@ -1,0 +1,1 @@
+{ "name": "clear-reminder", "version": "0.1.0", "description": "Erkennt beim Tippen einen Themenwechsel und schlägt /clear statt Weiterschleppen des alten Kontexts vor", "types": "./types/index.d.ts" }

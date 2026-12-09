@@ -1,0 +1,1 @@
+{ "name": "read-guard", "version": "0.1.0", "description": "Verhindert, dass riesige Dateien komplett in den Kontext gelesen werden" }

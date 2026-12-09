@@ -1,0 +1,1 @@
+{ "name": "context-meter", "version": "0.1.0", "description": "Zeigt den Füllstand des Kontextfensters, empfiehlt /compact und löst es per Taste aus", "types": "./types/index.d.ts" }
