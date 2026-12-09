@@ -80,16 +80,17 @@ export const register: Register = on => {
   })
 
   on('ui.render', { component: 'AbovePrompt' }, async ($, e, next) => {
-    const h = await read($, hint)
-    if (e.props.hasSurvey || e.props.isWorking || h === null) return next(e)
+    // Nicht `h` nennen: das ist die JSX-Funktion.
+    const shown = await read($, hint)
+    if (e.props.hasSurvey || e.props.isWorking || shown === null) return next(e)
     const { Box, Button, Text } = $.ui.resolve(e)
-    const k = Math.round(h.tokens / 1000)
+    const k = Math.round(shown.tokens / 1000)
 
     return (
       <Box>
         <Text color="yellow">Neues Thema? </Text>
         <Text dimColor>
-          Der alte Kontext ({k}k Tokens, {h.percent}%) würde mitgeschickt.{' '}
+          Der alte Kontext ({k}k Tokens, {shown.percent}%) würde mitgeschickt.{' '}
         </Text>
         <Button
           key="clear"

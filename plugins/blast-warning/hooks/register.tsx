@@ -2,7 +2,7 @@ import type { Register } from 'claude-code'
 
 // Befehle, die Dateien löschen oder Arbeit unwiderruflich verwerfen.
 const DANGER: { re: RegExp; what: string }[] = [
-  { re: /(^|[;&|(]\s*|\bsudo\s+|\bxargs\s+)rm\s/, what: 'Dateien löschen (rm)' },
+  { re: /(^|[;&|(]\s*|\bsudo\s+|\bxargs\s+)rm(\s|$)/, what: 'Dateien löschen (rm)' },
   { re: /\brmdir\s/, what: 'Ordner löschen (rmdir)' },
   { re: /\bfind\b[^\n]*\s-delete\b/, what: 'Dateien per find -delete löschen' },
   { re: /\bfind\b[^\n]*-exec\s+rm\b/, what: 'Dateien per find -exec rm löschen' },

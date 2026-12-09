@@ -36,6 +36,15 @@ Aus einer Shell geht es auch: `claude plugin install <mod> --marketplace simonqu
 
 In der Desktop-App: + neben dem Eingabefeld → Plugins → Add marketplace mit `simonquerfurth-afk/claude-mods` → Add plugin.
 
+## Tests
+
+Jeder Mod hat Tests in `plugins/<mod>/hooks/register.test.ts(x)`. Sie laufen ohne echte Sitzung gegen die Engine von Claude Code:
+
+```
+claude plugin test plugins/<mod>
+for m in plugins/*/; do claude plugin test "$m"; done   # alle
+```
+
 ## Anpassen
 
 Die Schwellen stehen jeweils oben in `plugins/<mod>/hooks/register.tsx` (z. B. `SUGGEST_AT`, `MAX_CHARS`, `MAX_BYTES`).
