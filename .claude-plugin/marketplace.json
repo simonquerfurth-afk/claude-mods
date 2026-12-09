@@ -1,12 +1,40 @@
 {
   "name": "claude-mods",
-  "owner": { "name": "simonquerfurth-afk" },
+  "owner": {
+    "name": "simonquerfurth-afk"
+  },
   "plugins": [
-    { "name": "context-meter", "source": "./plugins/context-meter" },
-    { "name": "model-advisor", "source": "./plugins/model-advisor" },
-    { "name": "output-trimmer", "source": "./plugins/output-trimmer" },
-    { "name": "read-guard", "source": "./plugins/read-guard" },
-    { "name": "usage-meter", "source": "./plugins/usage-meter" },
-    { "name": "clear-reminder", "source": "./plugins/clear-reminder" }
+    {
+      "name": "context-meter",
+      "source": "./plugins/context-meter"
+    },
+    {
+      "name": "model-advisor",
+      "source": "./plugins/model-advisor"
+    },
+    {
+      "name": "output-trimmer",
+      "source": "./plugins/output-trimmer"
+    },
+    {
+      "name": "read-guard",
+      "source": "./plugins/read-guard"
+    },
+    {
+      "name": "usage-meter",
+      "source": "./plugins/usage-meter"
+    },
+    {
+      "name": "clear-reminder",
+      "source": "./plugins/clear-reminder"
+    },
+    {
+      "name": "catch-me-up",
+      "source": "./plugins/catch-me-up"
+    },
+    {
+      "name": "blast-warning",
+      "source": "./plugins/blast-warning"
+    }
   ]
 }

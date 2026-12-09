@@ -1,6 +1,6 @@
 # claude-mods
 
-Sechs Mods für Claude Code, die beim Token-Sparen helfen.
+Acht Mods für Claude Code: Token sparen, den Überblick behalten und nichts versehentlich verlieren.
 
 | Mod | Was er tut |
 | --- | --- |
@@ -10,6 +10,8 @@ Sechs Mods für Claude Code, die beim Token-Sparen helfen.
 | `read-guard` | Verhindert, dass Dateien über 60 KB komplett gelesen werden. Claude soll stattdessen gezielt suchen und nur Ausschnitte lesen. |
 | `usage-meter` | Zeile mit Kosten der Sitzung, 5-Stunden-Limit, Wochenlimit und Prompt-Cache-Status. |
 | `clear-reminder` | Erkennt beim Tippen einen Themenwechsel und schlägt `/clear` vor, statt den alten Kontext mitzuschicken. |
+| `catch-me-up` | Seitenleiste: worum es in der Sitzung geht (deine erste Aufgabe), was zuletzt gefragt wurde, was erledigt ist, was noch ansteht, und welche Dateien zuletzt geändert wurden. Öffnet sich von selbst, sonst mit `/catchup`. |
+| `blast-warning` | Fragt dich, bevor Claude Dateien löscht oder Arbeit unwiderruflich verwirft (`rm`, `git reset --hard`, `git clean`, `git push --force`, `DROP TABLE` …). Blockieren ist die Vorauswahl. |
 
 ## Installation
 
@@ -24,6 +26,8 @@ Im Eingabefeld von Claude Code (Terminal), pro Mod:
 /plugin install read-guard --marketplace simonquerfurth-afk/claude-mods
 /plugin install usage-meter --marketplace simonquerfurth-afk/claude-mods
 /plugin install clear-reminder --marketplace simonquerfurth-afk/claude-mods
+/plugin install catch-me-up --marketplace simonquerfurth-afk/claude-mods
+/plugin install blast-warning --marketplace simonquerfurth-afk/claude-mods
 ```
 
 Beim ersten Mal mit `y` bestätigen, dass der Marketplace hinzugefügt wird, dann den Bereich **user** wählen (Enter). Dann sind die Mods in jeder Sitzung aktiv.

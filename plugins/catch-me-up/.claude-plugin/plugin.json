@@ -1,0 +1,1 @@
+{ "name": "catch-me-up", "version": "0.1.0", "description": "Seitenleiste: worum es in der Sitzung geht, was erledigt ist und was noch ansteht", "types": "./types/index.d.ts" }
